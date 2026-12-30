@@ -1,5 +1,4 @@
 # Hello-world_demo
-this is my first github repository
-<br>
-author-kuldeep
 
+this is my first github repository
+<br>author-jaydeep
